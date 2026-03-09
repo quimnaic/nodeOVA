@@ -1,0 +1,16 @@
+{
+  "rules": [
+    {
+      "condition": "fail_prompts",
+      "message": "Te recomendamos estudiar la lección de Ingeniería de Prompts"
+    },
+    {
+      "condition": "low_score_ai_concepts",
+      "message": "Debes reforzar conceptos básicos de Inteligencia Artificial"
+    },
+    {
+      "condition": "good_progress",
+      "message": "Puedes avanzar al siguiente nivel"
+    }
+  ]
+}
